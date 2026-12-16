@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحجز والتواصل - Ticket Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="brand">Ticket Zone</a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section">
+      <div class="container contact-grid">
+        <div>
+          <h1>نموذج حجز وتواصل Ticket Zone</h1>
+          <p>اختر الفنان (Ghostly أو Amr Diab) وأدخل بياناتك لإرسال طلب الحجز.</p>
+
+          <form id="bookingForm" class="booking-form" novalidate>
+            <div class="form-group">
+              <label for="artistSelect">اختر الفنان</label>
+              <select id="artistSelect" name="artistSelect">
+                <option value="Ghostly">Ghostly</option>
+                <option value="Amr Diab">Amr Diab</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="fullName">الاسم الكامل</label>
+              <input type="text" id="fullName" name="fullName" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">رقم الهاتف</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">فئة التذكرة وعدد المقاعد</label>
+              <textarea id="notes" name="notes" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-red">تأكيد طلب الحجز</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="contact-card">
+          <h2>معلومات الحجز والتواصل</h2>
+          <p><strong>المنصة:</strong> Ticket Zone</p>
+          <p><strong>رقم الحجز:</strong> 07718092650</p>
+          <p><strong>البريد الإلكتروني:</strong> mustaf9a122@gmail.com</p>
+          <p><strong>الفنانون المتاحون:</strong> Ghostly ، Amr Diab</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>Ticket Zone</strong>
+        <p>منصة حجز تذاكر الحفلات — Ghostly &amp; Amr Diab</p>
+      </div>
+      <div class="footer-contact">
+        <p>رقم الحجز: 07718092650</p>
+        <p>البريد الإلكتروني: mustaf9a122@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
